@@ -3,7 +3,7 @@ import HeaderSmallScrn from "../../components/HeaderSmallScrn";
 import Footer from "../../components/Footer";
 import FooterMobile from "../../components/FooterMobile";
 import Link from "next/link";
-import { FaFacebook, FaRegEnvelope, FaEnvelope } from "react-icons/fa";
+import { FaFacebook, FaTiktok, FaEnvelope } from "react-icons/fa";
 
 export async function generateMetadata({}) {  
 
@@ -34,12 +34,19 @@ export default function ContactPage() {
           <p></p>
           <p className=""><a>admin@clanpraises.com</a> </p>
         </div>
-        <div className="flex gap-3 mt-7">
+        <div className="flex gap-3 mt-9">
           {/*<div className="bg-white/70 rounded border border-gray-300 p-0.5 pb-0">*/}
             <FaFacebook className="text-blue-400" size={23}/>
           <p></p>
           <p className="ml-2"><Link className="text-blue-600/90 text-sm sm:text-md underline" href={'https://www.facebook.com/people/Clan-praises/61587423537078/'}> 
           https://www.facebook.com/people/Clan-praises/61587423537078/ </Link> </p>
+        </div>
+        <div className="flex gap-3 mt-9">
+          {/*<div className="bg-white/70 rounded border border-gray-300 p-0.5 pb-0">*/}
+            <FaTiktok className="text-black" size={23}/>
+          <p></p>
+          <p className="ml-2"><Link className="text-gray-800 text-sm sm:text-md underline" href={'https://vm.tiktok.com/ZS958J5s9yS4F-bQuLH/'}> 
+          https://vm.tiktok.com/ZS958J5s9yS4F-bQuLH/ </Link> </p>
         </div>
         
         </main>

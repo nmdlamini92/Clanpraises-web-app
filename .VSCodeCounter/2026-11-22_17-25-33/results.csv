@@ -1,0 +1,210 @@
+"filename", "language", "TypeScript", "JSON with Comments", "JavaScript", "JSON", "JavaScript JSX", "TypeScript JSX", "YAML", "PostCSS", "Prisma", "TOML", "MS SQL", "Markdown", "XML", "comment", "blank", "total"
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\.github\workflows\playwright.yml", "YAML", 0, 0, 0, 0, 0, 0, 27, 0, 0, 0, 0, 0, 0, 0, 1, 28
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\README.md", "Markdown", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 21, 0, 0, 13, 34
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\docker-compose.yml", "YAML", 0, 0, 0, 0, 0, 0, 32, 0, 0, 0, 0, 0, 0, 1, 6, 39
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\next.config.js", "JavaScript", 0, 0, 14, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 15, 7, 36
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\package-lock.json", "JSON", 0, 0, 0, 5973, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 5974
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\package.json", "JSON", 0, 0, 0, 40, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 41
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\playwright.config.ts", "TypeScript", 26, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 44, 10, 80
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\postcss.config.mjs", "JavaScript", 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 8
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\public\BantuBest.svg", "XML", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 90, 0, 1, 91
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\public\BantuLang.svg", "XML", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 10431, 1, 2, 10434
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\public\BantuLogo.svg", "XML", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 210, 0, 1, 211
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\public\SimpleIcon.svg", "XML", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 22, 0, 0, 22
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\public\env.js", "JavaScript", 0, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\public\feather.ico.svg", "XML", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 22, 0, 0, 22
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\public\feather.svg", "XML", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 21, 1, 0, 22
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\public\featherReg.svg", "XML", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 13, 1, 0, 14
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\public\manifest.json", "JSON", 0, 0, 0, 25, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 26
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\public\share-on-facebook.svg", "XML", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\public\share-on-whatsapp.svg", "XML", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\public\share-on-x.svg", "XML", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\scripts\inject-env.js", "JavaScript", 0, 0, 9, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 4, 14
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\Controllers\Auth-Controller.js", "JavaScript", 0, 0, 183, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 31, 54, 268
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\Controllers\ClanPraise-Controller.js", "JavaScript", 0, 0, 313, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 10, 72, 395
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\Controllers\facebookAuthController.js", "JavaScript", 0, 0, 58, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 25, 85
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\Controllers\googleAuthController.js", "JavaScript", 0, 0, 62, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 76, 28, 166
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\Middleware\checkSignInStatus.js", "JavaScript", 0, 0, 42, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 17, 61
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\Models\ClanPraise-Model.js", "JavaScript", 0, 0, 14, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 4, 19
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\Models\User-Model.js", "JavaScript", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\Routes\All-Routes.js", "JavaScript", 0, 0, 19, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 5, 28
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\Routes\authroutes.js", "JavaScript", 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 3, 9
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\package-lock.json", "JSON", 0, 0, 0, 4005, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 4006
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\package.json", "JSON", 0, 0, 0, 36, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 37
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\plugins\oauth.js", "JavaScript", 0, 0, 40, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 3, 46
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\plugins\userAnalytics.js", "JavaScript", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 45, 1, 46
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20220721161407_init\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 31, 0, 0, 9, 13, 53
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20240823151402_mob\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 1, 2, 9
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20240824101859_new\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 8, 3, 19
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20241002093933_tribe1\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 7, 2, 10
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20241005131722_user1\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 1, 2, 11
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20241012144426_userid\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 8, 2, 12
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20241012144554_userid_in_clan_praise\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1, 3
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20241013102020_req\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 9, 2, 13
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20241015181051_yniuse\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 9, 2, 13
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20241105094807_views\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 15, 0, 0, 6, 8, 29
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20241105154120_islike\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 11, 0, 0, 13, 8, 32
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20241105154929_byme\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 7, 1, 10
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20241106012906_ok\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 4, 4, 12
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20241106150319_mn\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 7, 1, 9
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20241107130315_vie\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 0, 3, 3, 9
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20241108024218_now\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 11, 2, 19
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20241109060553_id\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 8, 1, 11
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20241109090625_sg\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 0, 8, 1, 12
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20241121160120_report\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 3, 4, 15
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20241121161139_re\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 8, 1, 11
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20241129170149_nm\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 1, 1, 4
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20241202145714_yu\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 8, 8, 24
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20241205053344_hj\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 12, 0, 0, 1, 2, 15
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20241206130728_as\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 8, 1, 13
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20241213094126_nm\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1, 3
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250219111128_jk\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1, 3
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250226090117_def\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 11, 0, 0, 12, 7, 30
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250226095332_naw\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 2, 2, 6
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250226105725_nm\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 7, 1, 9
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250226131625_nj\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1, 3
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250226144543_lk\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 11, 4, 21
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250226151058_jk\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1, 3
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250227145348_lk\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 7, 1, 9
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250227151246_j\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 7, 0, 0, 12, 4, 23
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250227231742_nj\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5, 0, 0, 9, 2, 16
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250228092838_jk\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 35, 0, 0, 24, 18, 77
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250228144230_vb\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 7, 1, 9
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250302121122_ml\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1, 3
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250302122148_yh\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 2, 2, 6
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250308060810_gh\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1, 3
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250308134711_hj\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1, 3
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250325122641_sk\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 32, 0, 0, 23, 18, 73
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250326041346_bn\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 24, 0, 0, 8, 10, 42
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250328143201_kkj\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 21, 0, 0, 9, 12, 42
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250401020941_nk\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 9, 0, 0, 3, 4, 16
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250403044212_kl\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1, 3
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250404020715_eer\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 18, 0, 0, 13, 8, 39
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250411065858_mk\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 7, 1, 9
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250425054032_jk\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 14, 0, 0, 16, 3, 33
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250425054838_sa\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5, 0, 0, 11, 1, 17
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250425062458_sa\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 7, 0, 0, 13, 1, 21
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250425092004_fg\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1, 3
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250426095940_rt\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 0, 3, 3, 9
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250511113807_nm\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 12, 0, 0, 2, 4, 18
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250511120108_mk\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 7, 0, 0, 8, 3, 18
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250613153654_hj\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 14, 0, 0, 8, 9, 31
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250614061630_jk\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 7, 1, 9
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250622041324_kl\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 13, 0, 0, 3, 4, 20
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250715154039_ui\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1, 3
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250929030618_jj\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 11, 0, 0, 5, 6, 22
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250929081750_mm\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 7, 1, 10
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20251001063420_efe\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 4, 4, 12
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20251205022019_hj\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1, 3
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20260117110633_nkl\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 10, 3, 17
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20260223081357_ui\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 2, 2, 8
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20261115160316_testing\migration.sql", "MS SQL", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 10, 0, 0, 16, 5, 31
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\migration_lock.toml", "TOML", 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 2, 1, 4
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\schema.prisma", "Prisma", 0, 0, 0, 0, 0, 0, 0, 0, 264, 0, 0, 0, 0, 0, 34, 298
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\seed.js", "JavaScript", 0, 0, 66, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 13, 79
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\server.js", "JavaScript", 0, 0, 1926, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 98, 348, 2372
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\[tribe]\[posts]\[id]\client-clanpraise.js", "JavaScript", 0, 0, 42, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 3, 47
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\[tribe]\[posts]\[id]\loading.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 75, 0, 0, 0, 0, 0, 0, 0, 13, 19, 107
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\[tribe]\[posts]\[id]\page.js", "JavaScript", 0, 0, 79, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 11, 37, 127
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\[tribe]\[posts]\loading.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 64, 0, 0, 0, 0, 0, 0, 0, 14, 15, 93
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\[tribe]\[posts]\page.js", "JavaScript", 0, 0, 134, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 17, 45, 196
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\[tribe]\loading.js", "JavaScript", 0, 0, 65, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 15, 80
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\[tribe]\page.js", "JavaScript", 0, 0, 183, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 21, 62, 266
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\about\page.js", "JavaScript", 0, 0, 42, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 9, 51
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\analytics.js", "JavaScript", 0, 0, 12, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5, 17
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\auth\error\page.jsx", "JavaScript JSX", 0, 0, 0, 0, 36, 0, 0, 0, 0, 0, 0, 0, 0, 7, 10, 53
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\auth\signin\page.jsx", "JavaScript JSX", 0, 0, 0, 0, 38, 0, 0, 0, 0, 0, 0, 0, 0, 1, 5, 44
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\auth\signup\page.jsx", "JavaScript JSX", 0, 0, 0, 0, 37, 0, 0, 0, 0, 0, 0, 0, 0, 2, 5, 44
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\auth\success\page.jsx", "JavaScript JSX", 0, 0, 0, 0, 27, 0, 0, 0, 0, 0, 0, 0, 0, 2, 11, 40
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\contact\page.js", "JavaScript", 0, 0, 51, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 57
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\data-deletion\page.js", "JavaScript", 0, 0, 25, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 31
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\layout.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 92, 0, 0, 0, 0, 0, 0, 0, 37, 19, 148
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\loading.js", "JavaScript", 0, 0, 65, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 16, 81
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\manifest.json", "JSON", 0, 0, 0, 25, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 26
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\og\[id]\route.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 30, 0, 0, 0, 0, 0, 0, 0, 2, 5, 37
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\page.js", "JavaScript", 0, 0, 99, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 96, 44, 239
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\privacy-policy\page.js", "JavaScript", 0, 0, 45, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5, 50
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\site.webmanifest", "JSON", 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\sitemap.js", "JavaScript", 0, 0, 42, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 19, 67
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\sitemapp.js", "JavaScript", 0, 0, 42, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 19, 67
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\styles.css", "PostCSS", 0, 0, 0, 0, 0, 0, 0, 353, 0, 0, 0, 0, 0, 41, 79, 473
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\AddClanNsearchBar.js", "JavaScript", 0, 0, 32, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 14, 50
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\AddClanPraise.js", "JavaScript", 0, 0, 133, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 14, 28, 175
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\AddClanPraiseFormAdmin.js", "JavaScript", 0, 0, 254, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 12, 46, 312
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\AddClanPraiseFormUser.js", "JavaScript", 0, 0, 247, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 20, 46, 313
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\AdsterraMob.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 31, 0, 0, 0, 0, 0, 0, 0, 0, 6, 37
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\BantuIcon.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 223, 0, 0, 0, 0, 0, 0, 0, 0, 5, 228
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\BeStakeholderUser.js", "JavaScript", 0, 0, 20, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 24
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\CardClanPraise.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 80, 0, 0, 0, 0, 0, 0, 0, 29, 9, 118
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\CardClanPraise_HomePage.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 98, 0, 0, 0, 0, 0, 0, 0, 49, 14, 161
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\CardHistory.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 88, 0, 0, 0, 0, 0, 0, 0, 12, 6, 106
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\CardHistoryInteractive.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 95, 0, 0, 0, 0, 0, 0, 0, 14, 9, 118
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\ClanPraisesFolder.js", "JavaScript", 0, 0, 9, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 15
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\Comment.js", "JavaScript", 0, 0, 194, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 7, 16, 217
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\CommentForm.js", "JavaScript", 0, 0, 47, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 55
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\CommentFormGuest.js", "JavaScript", 0, 0, 98, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 11, 19, 128
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\CommentList.js", "JavaScript", 0, 0, 17, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 7, 24
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\Definition.js", "JavaScript", 0, 0, 208, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 22, 18, 248
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\DefinitionForm.js", "JavaScript", 0, 0, 58, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 9, 70
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\DefinitionList.js", "JavaScript", 0, 0, 23, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 9, 33
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\Definitions_Modal.js", "JavaScript", 0, 0, 186, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 13, 35, 234
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\EmailNotificationsButton.js", "JavaScript", 0, 0, 113, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 78, 35, 226
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\FeaturedLiterature.js", "JavaScript", 0, 0, 44, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 21, 9, 74
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\FinishSignUp.js", "JavaScript", 0, 0, 64, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 10, 75
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\FiveStarRating.js", "JavaScript", 0, 0, 23, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5, 28
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\FiveStarRatingInterActive.js", "JavaScript", 0, 0, 43, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 11, 55
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\Footer.js", "JavaScript", 0, 0, 34, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 40
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\FooterMobile.js", "JavaScript", 0, 0, 28, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 31
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\FormattedParagrahOnCard.js", "JavaScript", 0, 0, 48, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 9, 61
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\FormattedParagrahOnPage.js", "JavaScript", 0, 0, 48, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 9, 61
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\FormattedParagraph.js", "JavaScript", 0, 0, 59, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 15, 13, 87
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\FormattedParagraphs.js", "JavaScript", 0, 0, 86, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 10, 10, 106
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\FormattedParagraphsUnclickable.js", "JavaScript", 0, 0, 43, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 42, 14, 99
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\FormattedParagraphsUnclickablePNotes.js", "JavaScript", 0, 0, 43, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 42, 12, 97
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\FormattedPoem.js", "JavaScript", 0, 0, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 15, 13, 88
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\FormattedPoemOnCard.js", "JavaScript", 0, 0, 40, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 33, 13, 86
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\Header1.jsx", "JavaScript JSX", 0, 0, 0, 0, 322, 0, 0, 0, 0, 0, 0, 0, 0, 15, 65, 402
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\HeaderSmallScrn.js", "JavaScript", 0, 0, 362, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 50, 70, 482
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\HighlightableTex33.jsx", "JavaScript JSX", 0, 0, 0, 0, 68, 0, 0, 0, 0, 0, 0, 0, 0, 25, 19, 112
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\Homepage.jsx", "JavaScript JSX", 0, 0, 0, 0, 64, 0, 0, 0, 0, 0, 0, 0, 0, 0, 10, 74
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\IconBtn.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 22, 0, 0, 0, 0, 0, 0, 0, 0, 3, 25
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\MostPopularAllposts.js", "JavaScript", 0, 0, 85, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 19, 104
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\MostPopularHistoryPosts.js", "JavaScript", 0, 0, 66, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 15, 82
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\MostPopularTribePosts.js", "JavaScript", 0, 0, 65, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 15, 81
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\Post.js", "JavaScript", 0, 0, 816, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 35, 155, 1006
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\Review.js", "JavaScript", 0, 0, 196, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 13, 217
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\ReviewForm.js", "JavaScript", 0, 0, 93, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 14, 113
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\ReviewList.js", "JavaScript", 0, 0, 17, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 23
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\Review_Modal.js", "JavaScript", 0, 0, 146, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 9, 21, 176
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\SearchBar.js", "JavaScript", 0, 0, 270, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 33, 69, 372
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\SendFeedback.js", "JavaScript", 0, 0, 158, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 15, 29, 202
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\SendFeedbackmini.js", "JavaScript", 0, 0, 163, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 15, 29, 207
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\ShareClanPraise.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 66, 0, 0, 0, 0, 0, 0, 0, 0, 9, 75
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\ShareOnFacebook.js", "JavaScript", 0, 0, 24, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 15, 41
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\ShareOnTwitter.js", "JavaScript", 0, 0, 19, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 6, 27
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\ShareOnWhatsApp.js", "JavaScript", 0, 0, 22, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 8, 34
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\Sharebutton.js", "JavaScript", 0, 0, 70, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 13, 84
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\SignInComp.js", "JavaScript", 0, 0, 111, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 13, 25, 149
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\SignUpComp.js", "JavaScript", 0, 0, 305, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 23, 69, 397
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\SocialAuthButtons.jsx", "JavaScript JSX", 0, 0, 0, 0, 45, 0, 0, 0, 0, 0, 0, 0, 0, 15, 15, 75
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\SwiperSlide.js", "JavaScript", 0, 0, 30, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 6, 37
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\Validations.js", "JavaScript", 0, 0, 165, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28, 57, 250
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\contexts\PostContext.js", "JavaScript", 0, 0, 318, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 10, 45, 373
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\contexts\SignUpFormContext.js", "JavaScript", 0, 0, 10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 3, 15
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\hooks\useAsync.js", "JavaScript", 0, 0, 35, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 10, 45
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\hooks\useUser.js", "JavaScript", 0, 0, 30, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 8, 44
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\hooks\verifyUser.js", "JavaScript", 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 6
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\lib\gtag.ts", "TypeScript", 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 9
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\lib\posts.js", "JavaScript", 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 10
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\services\Comments.js", "JavaScript", 0, 0, 45, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 53
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\services\Definitions.js", "JavaScript", 0, 0, 40, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 7, 47
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\services\Reviews.js", "JavaScript", 0, 0, 40, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 10, 50
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\services\makeRequest.js", "JavaScript", 0, 0, 29, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 7, 42
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\services\posts.ts", "TypeScript", 38, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 11, 52
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\sw.js", "JavaScript", 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\tailwind.config.js", "JavaScript", 0, 0, 56, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 4, 61
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\tests\example.spec.ts", "TypeScript", 10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 6, 19
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\tests\url-health.spec.ts", "TypeScript", 11, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 3, 15
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\tests\urls-space-char.spec.ts", "TypeScript", 10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 6, 18
+"c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\tsconfig.json", "JSON with Comments", 0, 42, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 82, 1, 125
+"Total", "-", 101, 42, 9784, 10105, 637, 964, 59, 353, 264, 1, 442, 21, 10812, 1947, 2748, 38280

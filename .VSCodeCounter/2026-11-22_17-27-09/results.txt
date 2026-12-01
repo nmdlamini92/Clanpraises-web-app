@@ -1,0 +1,351 @@
+Date : 2026-11-22 17:27:09
+Directory : c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans
+Total : 208 files,  33585 codes, 1947 comments, 2748 blanks, all 38280 lines
+
+Languages
++--------------------+------------+------------+------------+------------+------------+
+| language           | files      | code       | comment    | blank      | total      |
++--------------------+------------+------------+------------+------------+------------+
+| XML                |         10 |     10,812 |          3 |          4 |     10,819 |
+| JSON               |          7 |     10,105 |          0 |          6 |     10,111 |
+| JavaScript         |         92 |      9,784 |      1,096 |      2,075 |     12,955 |
+| TypeScript JSX     |         12 |        964 |        170 |        119 |      1,253 |
+| JavaScript JSX     |          8 |        637 |         67 |        140 |        844 |
+| MS SQL             |         66 |        442 |        431 |        231 |      1,104 |
+| PostCSS            |          1 |        353 |         41 |         79 |        473 |
+| Prisma             |          1 |        264 |          0 |         34 |        298 |
+| TypeScript         |          6 |        101 |         54 |         38 |        193 |
+| YAML               |          2 |         59 |          1 |          7 |         67 |
+| JSON with Comments |          1 |         42 |         82 |          1 |        125 |
+| Markdown           |          1 |         21 |          0 |         13 |         34 |
+| TOML               |          1 |          1 |          2 |          1 |          4 |
++--------------------+------------+------------+------------+------------+------------+
+
+Directories
++----------------------------------------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| path                                                                                                                                   | files      | code       | comment    | blank      | total      |
++----------------------------------------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| .                                                                                                                                      |        208 |     33,585 |      1,947 |      2,748 |     38,280 |
+| . (Files)                                                                                                                              |         10 |      6,211 |        145 |         43 |      6,399 |
+| .github                                                                                                                                |          1 |         27 |          0 |          1 |         28 |
+| .github\workflows                                                                                                                      |          1 |         27 |          0 |          1 |         28 |
+| public                                                                                                                                 |         12 |     10,840 |          3 |          5 |     10,848 |
+| scripts                                                                                                                                |          1 |          9 |          1 |          4 |         14 |
+| server                                                                                                                                 |         83 |      7,475 |        707 |        842 |      9,024 |
+| server (Files)                                                                                                                         |          3 |      5,967 |         98 |        350 |      6,415 |
+| server\Controllers                                                                                                                     |          4 |        616 |        119 |        179 |        914 |
+| server\Middleware                                                                                                                      |          1 |         42 |          2 |         17 |         61 |
+| server\Models                                                                                                                          |          2 |         14 |          1 |          5 |         20 |
+| server\Routes                                                                                                                          |          2 |         23 |          6 |          8 |         37 |
+| server\plugins                                                                                                                         |          2 |         40 |         48 |          4 |         92 |
+| server\prisma                                                                                                                          |         69 |        773 |        433 |        279 |      1,485 |
+| server\prisma (Files)                                                                                                                  |          2 |        330 |          0 |         47 |        377 |
+| server\prisma\migrations                                                                                                               |         67 |        443 |        433 |        232 |      1,108 |
+| server\prisma\migrations (Files)                                                                                                       |          1 |          1 |          2 |          1 |          4 |
+| server\prisma\migrations\20220721161407_init                                                                                           |          1 |         31 |          9 |         13 |         53 |
+| server\prisma\migrations\20240823151402_mob                                                                                            |          1 |          6 |          1 |          2 |          9 |
+| server\prisma\migrations\20240824101859_new                                                                                            |          1 |          8 |          8 |          3 |         19 |
+| server\prisma\migrations\20241002093933_tribe1                                                                                         |          1 |          1 |          7 |          2 |         10 |
+| server\prisma\migrations\20241005131722_user1                                                                                          |          1 |          8 |          1 |          2 |         11 |
+| server\prisma\migrations\20241012144426_userid                                                                                         |          1 |          2 |          8 |          2 |         12 |
+| server\prisma\migrations\20241012144554_userid_in_clan_praise                                                                          |          1 |          1 |          1 |          1 |          3 |
+| server\prisma\migrations\20241013102020_req                                                                                            |          1 |          2 |          9 |          2 |         13 |
+| server\prisma\migrations\20241015181051_yniuse                                                                                         |          1 |          2 |          9 |          2 |         13 |
+| server\prisma\migrations\20241105094807_views                                                                                          |          1 |         15 |          6 |          8 |         29 |
+| server\prisma\migrations\20241105154120_islike                                                                                         |          1 |         11 |         13 |          8 |         32 |
+| server\prisma\migrations\20241105154929_byme                                                                                           |          1 |          2 |          7 |          1 |         10 |
+| server\prisma\migrations\20241106012906_ok                                                                                             |          1 |          4 |          4 |          4 |         12 |
+| server\prisma\migrations\20241106150319_mn                                                                                             |          1 |          1 |          7 |          1 |          9 |
+| server\prisma\migrations\20241107130315_vie                                                                                            |          1 |          3 |          3 |          3 |          9 |
+| server\prisma\migrations\20241108024218_now                                                                                            |          1 |          6 |         11 |          2 |         19 |
+| server\prisma\migrations\20241109060553_id                                                                                             |          1 |          2 |          8 |          1 |         11 |
+| server\prisma\migrations\20241109090625_sg                                                                                             |          1 |          3 |          8 |          1 |         12 |
+| server\prisma\migrations\20241121160120_report                                                                                         |          1 |          8 |          3 |          4 |         15 |
+| server\prisma\migrations\20241121161139_re                                                                                             |          1 |          2 |          8 |          1 |         11 |
+| server\prisma\migrations\20241129170149_nm                                                                                             |          1 |          2 |          1 |          1 |          4 |
+| server\prisma\migrations\20241202145714_yu                                                                                             |          1 |          8 |          8 |          8 |         24 |
+| server\prisma\migrations\20241205053344_hj                                                                                             |          1 |         12 |          1 |          2 |         15 |
+| server\prisma\migrations\20241206130728_as                                                                                             |          1 |          4 |          8 |          1 |         13 |
+| server\prisma\migrations\20241213094126_nm                                                                                             |          1 |          1 |          1 |          1 |          3 |
+| server\prisma\migrations\20250219111128_jk                                                                                             |          1 |          1 |          1 |          1 |          3 |
+| server\prisma\migrations\20250226090117_def                                                                                            |          1 |         11 |         12 |          7 |         30 |
+| server\prisma\migrations\20250226095332_naw                                                                                            |          1 |          2 |          2 |          2 |          6 |
+| server\prisma\migrations\20250226105725_nm                                                                                             |          1 |          1 |          7 |          1 |          9 |
+| server\prisma\migrations\20250226131625_nj                                                                                             |          1 |          1 |          1 |          1 |          3 |
+| server\prisma\migrations\20250226144543_lk                                                                                             |          1 |          6 |         11 |          4 |         21 |
+| server\prisma\migrations\20250226151058_jk                                                                                             |          1 |          1 |          1 |          1 |          3 |
+| server\prisma\migrations\20250227145348_lk                                                                                             |          1 |          1 |          7 |          1 |          9 |
+| server\prisma\migrations\20250227151246_j                                                                                              |          1 |          7 |         12 |          4 |         23 |
+| server\prisma\migrations\20250227231742_nj                                                                                             |          1 |          5 |          9 |          2 |         16 |
+| server\prisma\migrations\20250228092838_jk                                                                                             |          1 |         35 |         24 |         18 |         77 |
+| server\prisma\migrations\20250228144230_vb                                                                                             |          1 |          1 |          7 |          1 |          9 |
+| server\prisma\migrations\20250302121122_ml                                                                                             |          1 |          1 |          1 |          1 |          3 |
+| server\prisma\migrations\20250302122148_yh                                                                                             |          1 |          2 |          2 |          2 |          6 |
+| server\prisma\migrations\20250308060810_gh                                                                                             |          1 |          1 |          1 |          1 |          3 |
+| server\prisma\migrations\20250308134711_hj                                                                                             |          1 |          1 |          1 |          1 |          3 |
+| server\prisma\migrations\20250325122641_sk                                                                                             |          1 |         32 |         23 |         18 |         73 |
+| server\prisma\migrations\20250326041346_bn                                                                                             |          1 |         24 |          8 |         10 |         42 |
+| server\prisma\migrations\20250328143201_kkj                                                                                            |          1 |         21 |          9 |         12 |         42 |
+| server\prisma\migrations\20250401020941_nk                                                                                             |          1 |          9 |          3 |          4 |         16 |
+| server\prisma\migrations\20250403044212_kl                                                                                             |          1 |          1 |          1 |          1 |          3 |
+| server\prisma\migrations\20250404020715_eer                                                                                            |          1 |         18 |         13 |          8 |         39 |
+| server\prisma\migrations\20250411065858_mk                                                                                             |          1 |          1 |          7 |          1 |          9 |
+| server\prisma\migrations\20250425054032_jk                                                                                             |          1 |         14 |         16 |          3 |         33 |
+| server\prisma\migrations\20250425054838_sa                                                                                             |          1 |          5 |         11 |          1 |         17 |
+| server\prisma\migrations\20250425062458_sa                                                                                             |          1 |          7 |         13 |          1 |         21 |
+| server\prisma\migrations\20250425092004_fg                                                                                             |          1 |          1 |          1 |          1 |          3 |
+| server\prisma\migrations\20250426095940_rt                                                                                             |          1 |          3 |          3 |          3 |          9 |
+| server\prisma\migrations\20250511113807_nm                                                                                             |          1 |         12 |          2 |          4 |         18 |
+| server\prisma\migrations\20250511120108_mk                                                                                             |          1 |          7 |          8 |          3 |         18 |
+| server\prisma\migrations\20250613153654_hj                                                                                             |          1 |         14 |          8 |          9 |         31 |
+| server\prisma\migrations\20250614061630_jk                                                                                             |          1 |          1 |          7 |          1 |          9 |
+| server\prisma\migrations\20250622041324_kl                                                                                             |          1 |         13 |          3 |          4 |         20 |
+| server\prisma\migrations\20250715154039_ui                                                                                             |          1 |          1 |          1 |          1 |          3 |
+| server\prisma\migrations\20250929030618_jj                                                                                             |          1 |         11 |          5 |          6 |         22 |
+| server\prisma\migrations\20250929081750_mm                                                                                             |          1 |          2 |          7 |          1 |         10 |
+| server\prisma\migrations\20251001063420_efe                                                                                            |          1 |          4 |          4 |          4 |         12 |
+| server\prisma\migrations\20251205022019_hj                                                                                             |          1 |          1 |          1 |          1 |          3 |
+| server\prisma\migrations\20260117110633_nkl                                                                                            |          1 |          4 |         10 |          3 |         17 |
+| server\prisma\migrations\20260223081357_ui                                                                                             |          1 |          4 |          2 |          2 |          8 |
+| server\prisma\migrations\20261115160316_testing                                                                                        |          1 |         10 |         16 |          5 |         31 |
+| src                                                                                                                                    |         98 |      8,992 |      1,085 |      1,838 |     11,915 |
+| src\app                                                                                                                                |         25 |      1,704 |        278 |        460 |      2,442 |
+| src\app (Files)                                                                                                                        |          9 |        731 |        186 |        202 |      1,119 |
+| src\app\[tribe]                                                                                                                        |          7 |        642 |         78 |        196 |        916 |
+| src\app\[tribe] (Files)                                                                                                                |          2 |        248 |         21 |         77 |        346 |
+| src\app\[tribe]\[posts]                                                                                                                |          5 |        394 |         57 |        119 |        570 |
+| src\app\[tribe]\[posts] (Files)                                                                                                        |          2 |        198 |         31 |         60 |        289 |
+| src\app\[tribe]\[posts]\[id]                                                                                                           |          3 |        196 |         26 |         59 |        281 |
+| src\app\about                                                                                                                          |          1 |         42 |          0 |          9 |         51 |
+| src\app\auth                                                                                                                           |          4 |        138 |         12 |         31 |        181 |
+| src\app\auth\error                                                                                                                     |          1 |         36 |          7 |         10 |         53 |
+| src\app\auth\signin                                                                                                                    |          1 |         38 |          1 |          5 |         44 |
+| src\app\auth\signup                                                                                                                    |          1 |         37 |          2 |          5 |         44 |
+| src\app\auth\success                                                                                                                   |          1 |         27 |          2 |         11 |         40 |
+| src\app\contact                                                                                                                        |          1 |         51 |          0 |          6 |         57 |
+| src\app\data-deletion                                                                                                                  |          1 |         25 |          0 |          6 |         31 |
+| src\app\og                                                                                                                             |          1 |         30 |          2 |          5 |         37 |
+| src\app\og\[id]                                                                                                                        |          1 |         30 |          2 |          5 |         37 |
+| src\app\privacy-policy                                                                                                                 |          1 |         45 |          0 |          5 |         50 |
+| src\components                                                                                                                         |         61 |      6,687 |        779 |      1,261 |      8,727 |
+| src\contexts                                                                                                                           |          2 |        328 |         12 |         48 |        388 |
+| src\hooks                                                                                                                              |          3 |         69 |          6 |         20 |         95 |
+| src\lib                                                                                                                                |          2 |         12 |          1 |          6 |         19 |
+| src\services                                                                                                                           |          5 |        192 |          9 |         43 |        244 |
+| tests                                                                                                                                  |          3 |         31 |          6 |         15 |         52 |
++----------------------------------------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+
+Files
++----------------------------------------------------------------------------------------------------------------------------------------+--------------------+------------+------------+------------+------------+
+| filename                                                                                                                               | language           | code       | comment    | blank      | total      |
++----------------------------------------------------------------------------------------------------------------------------------------+--------------------+------------+------------+------------+------------+
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\.github\workflows\playwright.yml                                            | YAML               |         27 |          0 |          1 |         28 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\README.md                                                                   | Markdown           |         21 |          0 |         13 |         34 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\docker-compose.yml                                                          | YAML               |         32 |          1 |          6 |         39 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\next.config.js                                                              | JavaScript         |         14 |         15 |          7 |         36 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\package-lock.json                                                           | JSON               |      5,973 |          0 |          1 |      5,974 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\package.json                                                                | JSON               |         40 |          0 |          1 |         41 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\playwright.config.ts                                                        | TypeScript         |         26 |         44 |         10 |         80 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\postcss.config.mjs                                                          | JavaScript         |          6 |          2 |          0 |          8 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\public\BantuBest.svg                                                        | XML                |         90 |          0 |          1 |         91 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\public\BantuLang.svg                                                        | XML                |     10,431 |          1 |          2 |     10,434 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\public\BantuLogo.svg                                                        | XML                |        210 |          0 |          1 |        211 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\public\SimpleIcon.svg                                                       | XML                |         22 |          0 |          0 |         22 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\public\env.js                                                               | JavaScript         |          3 |          0 |          0 |          3 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\public\feather.ico.svg                                                      | XML                |         22 |          0 |          0 |         22 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\public\feather.svg                                                          | XML                |         21 |          1 |          0 |         22 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\public\featherReg.svg                                                       | XML                |         13 |          1 |          0 |         14 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\public\manifest.json                                                        | JSON               |         25 |          0 |          1 |         26 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\public\share-on-facebook.svg                                                | XML                |          1 |          0 |          0 |          1 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\public\share-on-whatsapp.svg                                                | XML                |          1 |          0 |          0 |          1 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\public\share-on-x.svg                                                       | XML                |          1 |          0 |          0 |          1 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\scripts\inject-env.js                                                       | JavaScript         |          9 |          1 |          4 |         14 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\Controllers\Auth-Controller.js                                       | JavaScript         |        183 |         31 |         54 |        268 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\Controllers\ClanPraise-Controller.js                                 | JavaScript         |        313 |         10 |         72 |        395 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\Controllers\facebookAuthController.js                                | JavaScript         |         58 |          2 |         25 |         85 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\Controllers\googleAuthController.js                                  | JavaScript         |         62 |         76 |         28 |        166 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\Middleware\checkSignInStatus.js                                      | JavaScript         |         42 |          2 |         17 |         61 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\Models\ClanPraise-Model.js                                           | JavaScript         |         14 |          1 |          4 |         19 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\Models\User-Model.js                                                 | JavaScript         |          0 |          0 |          1 |          1 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\Routes\All-Routes.js                                                 | JavaScript         |         19 |          4 |          5 |         28 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\Routes\authroutes.js                                                 | JavaScript         |          4 |          2 |          3 |          9 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\package-lock.json                                                    | JSON               |      4,005 |          0 |          1 |      4,006 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\package.json                                                         | JSON               |         36 |          0 |          1 |         37 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\plugins\oauth.js                                                     | JavaScript         |         40 |          3 |          3 |         46 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\plugins\userAnalytics.js                                             | JavaScript         |          0 |         45 |          1 |         46 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20220721161407_init\migration.sql                  | MS SQL             |         31 |          9 |         13 |         53 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20240823151402_mob\migration.sql                   | MS SQL             |          6 |          1 |          2 |          9 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20240824101859_new\migration.sql                   | MS SQL             |          8 |          8 |          3 |         19 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20241002093933_tribe1\migration.sql                | MS SQL             |          1 |          7 |          2 |         10 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20241005131722_user1\migration.sql                 | MS SQL             |          8 |          1 |          2 |         11 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20241012144426_userid\migration.sql                | MS SQL             |          2 |          8 |          2 |         12 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20241012144554_userid_in_clan_praise\migration.sql | MS SQL             |          1 |          1 |          1 |          3 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20241013102020_req\migration.sql                   | MS SQL             |          2 |          9 |          2 |         13 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20241015181051_yniuse\migration.sql                | MS SQL             |          2 |          9 |          2 |         13 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20241105094807_views\migration.sql                 | MS SQL             |         15 |          6 |          8 |         29 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20241105154120_islike\migration.sql                | MS SQL             |         11 |         13 |          8 |         32 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20241105154929_byme\migration.sql                  | MS SQL             |          2 |          7 |          1 |         10 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20241106012906_ok\migration.sql                    | MS SQL             |          4 |          4 |          4 |         12 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20241106150319_mn\migration.sql                    | MS SQL             |          1 |          7 |          1 |          9 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20241107130315_vie\migration.sql                   | MS SQL             |          3 |          3 |          3 |          9 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20241108024218_now\migration.sql                   | MS SQL             |          6 |         11 |          2 |         19 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20241109060553_id\migration.sql                    | MS SQL             |          2 |          8 |          1 |         11 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20241109090625_sg\migration.sql                    | MS SQL             |          3 |          8 |          1 |         12 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20241121160120_report\migration.sql                | MS SQL             |          8 |          3 |          4 |         15 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20241121161139_re\migration.sql                    | MS SQL             |          2 |          8 |          1 |         11 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20241129170149_nm\migration.sql                    | MS SQL             |          2 |          1 |          1 |          4 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20241202145714_yu\migration.sql                    | MS SQL             |          8 |          8 |          8 |         24 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20241205053344_hj\migration.sql                    | MS SQL             |         12 |          1 |          2 |         15 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20241206130728_as\migration.sql                    | MS SQL             |          4 |          8 |          1 |         13 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20241213094126_nm\migration.sql                    | MS SQL             |          1 |          1 |          1 |          3 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250219111128_jk\migration.sql                    | MS SQL             |          1 |          1 |          1 |          3 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250226090117_def\migration.sql                   | MS SQL             |         11 |         12 |          7 |         30 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250226095332_naw\migration.sql                   | MS SQL             |          2 |          2 |          2 |          6 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250226105725_nm\migration.sql                    | MS SQL             |          1 |          7 |          1 |          9 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250226131625_nj\migration.sql                    | MS SQL             |          1 |          1 |          1 |          3 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250226144543_lk\migration.sql                    | MS SQL             |          6 |         11 |          4 |         21 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250226151058_jk\migration.sql                    | MS SQL             |          1 |          1 |          1 |          3 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250227145348_lk\migration.sql                    | MS SQL             |          1 |          7 |          1 |          9 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250227151246_j\migration.sql                     | MS SQL             |          7 |         12 |          4 |         23 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250227231742_nj\migration.sql                    | MS SQL             |          5 |          9 |          2 |         16 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250228092838_jk\migration.sql                    | MS SQL             |         35 |         24 |         18 |         77 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250228144230_vb\migration.sql                    | MS SQL             |          1 |          7 |          1 |          9 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250302121122_ml\migration.sql                    | MS SQL             |          1 |          1 |          1 |          3 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250302122148_yh\migration.sql                    | MS SQL             |          2 |          2 |          2 |          6 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250308060810_gh\migration.sql                    | MS SQL             |          1 |          1 |          1 |          3 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250308134711_hj\migration.sql                    | MS SQL             |          1 |          1 |          1 |          3 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250325122641_sk\migration.sql                    | MS SQL             |         32 |         23 |         18 |         73 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250326041346_bn\migration.sql                    | MS SQL             |         24 |          8 |         10 |         42 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250328143201_kkj\migration.sql                   | MS SQL             |         21 |          9 |         12 |         42 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250401020941_nk\migration.sql                    | MS SQL             |          9 |          3 |          4 |         16 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250403044212_kl\migration.sql                    | MS SQL             |          1 |          1 |          1 |          3 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250404020715_eer\migration.sql                   | MS SQL             |         18 |         13 |          8 |         39 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250411065858_mk\migration.sql                    | MS SQL             |          1 |          7 |          1 |          9 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250425054032_jk\migration.sql                    | MS SQL             |         14 |         16 |          3 |         33 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250425054838_sa\migration.sql                    | MS SQL             |          5 |         11 |          1 |         17 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250425062458_sa\migration.sql                    | MS SQL             |          7 |         13 |          1 |         21 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250425092004_fg\migration.sql                    | MS SQL             |          1 |          1 |          1 |          3 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250426095940_rt\migration.sql                    | MS SQL             |          3 |          3 |          3 |          9 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250511113807_nm\migration.sql                    | MS SQL             |         12 |          2 |          4 |         18 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250511120108_mk\migration.sql                    | MS SQL             |          7 |          8 |          3 |         18 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250613153654_hj\migration.sql                    | MS SQL             |         14 |          8 |          9 |         31 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250614061630_jk\migration.sql                    | MS SQL             |          1 |          7 |          1 |          9 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250622041324_kl\migration.sql                    | MS SQL             |         13 |          3 |          4 |         20 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250715154039_ui\migration.sql                    | MS SQL             |          1 |          1 |          1 |          3 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250929030618_jj\migration.sql                    | MS SQL             |         11 |          5 |          6 |         22 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20250929081750_mm\migration.sql                    | MS SQL             |          2 |          7 |          1 |         10 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20251001063420_efe\migration.sql                   | MS SQL             |          4 |          4 |          4 |         12 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20251205022019_hj\migration.sql                    | MS SQL             |          1 |          1 |          1 |          3 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20260117110633_nkl\migration.sql                   | MS SQL             |          4 |         10 |          3 |         17 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20260223081357_ui\migration.sql                    | MS SQL             |          4 |          2 |          2 |          8 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\20261115160316_testing\migration.sql               | MS SQL             |         10 |         16 |          5 |         31 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\migrations\migration_lock.toml                                | TOML               |          1 |          2 |          1 |          4 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\schema.prisma                                                 | Prisma             |        264 |          0 |         34 |        298 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\prisma\seed.js                                                       | JavaScript         |         66 |          0 |         13 |         79 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\server\server.js                                                            | JavaScript         |      1,926 |         98 |        348 |      2,372 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\[tribe]\[posts]\[id]\client-clanpraise.js                           | JavaScript         |         42 |          2 |          3 |         47 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\[tribe]\[posts]\[id]\loading.tsx                                    | TypeScript JSX     |         75 |         13 |         19 |        107 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\[tribe]\[posts]\[id]\page.js                                        | JavaScript         |         79 |         11 |         37 |        127 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\[tribe]\[posts]\loading.tsx                                         | TypeScript JSX     |         64 |         14 |         15 |         93 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\[tribe]\[posts]\page.js                                             | JavaScript         |        134 |         17 |         45 |        196 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\[tribe]\loading.js                                                  | JavaScript         |         65 |          0 |         15 |         80 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\[tribe]\page.js                                                     | JavaScript         |        183 |         21 |         62 |        266 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\about\page.js                                                       | JavaScript         |         42 |          0 |          9 |         51 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\analytics.js                                                        | JavaScript         |         12 |          0 |          5 |         17 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\auth\error\page.jsx                                                 | JavaScript JSX     |         36 |          7 |         10 |         53 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\auth\signin\page.jsx                                                | JavaScript JSX     |         38 |          1 |          5 |         44 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\auth\signup\page.jsx                                                | JavaScript JSX     |         37 |          2 |          5 |         44 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\auth\success\page.jsx                                               | JavaScript JSX     |         27 |          2 |         11 |         40 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\contact\page.js                                                     | JavaScript         |         51 |          0 |          6 |         57 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\data-deletion\page.js                                               | JavaScript         |         25 |          0 |          6 |         31 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\layout.tsx                                                          | TypeScript JSX     |         92 |         37 |         19 |        148 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\loading.js                                                          | JavaScript         |         65 |          0 |         16 |         81 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\manifest.json                                                       | JSON               |         25 |          0 |          1 |         26 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\og\[id]\route.tsx                                                   | TypeScript JSX     |         30 |          2 |          5 |         37 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\page.js                                                             | JavaScript         |         99 |         96 |         44 |        239 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\privacy-policy\page.js                                              | JavaScript         |         45 |          0 |          5 |         50 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\site.webmanifest                                                    | JSON               |          1 |          0 |          0 |          1 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\sitemap.js                                                          | JavaScript         |         42 |          6 |         19 |         67 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\sitemapp.js                                                         | JavaScript         |         42 |          6 |         19 |         67 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\app\styles.css                                                          | PostCSS            |        353 |         41 |         79 |        473 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\AddClanNsearchBar.js                                         | JavaScript         |         32 |          4 |         14 |         50 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\AddClanPraise.js                                             | JavaScript         |        133 |         14 |         28 |        175 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\AddClanPraiseFormAdmin.js                                    | JavaScript         |        254 |         12 |         46 |        312 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\AddClanPraiseFormUser.js                                     | JavaScript         |        247 |         20 |         46 |        313 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\AdsterraMob.tsx                                              | TypeScript JSX     |         31 |          0 |          6 |         37 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\BantuIcon.tsx                                                | TypeScript JSX     |        223 |          0 |          5 |        228 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\BeStakeholderUser.js                                         | JavaScript         |         20 |          0 |          4 |         24 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\CardClanPraise.tsx                                           | TypeScript JSX     |         80 |         29 |          9 |        118 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\CardClanPraise_HomePage.tsx                                  | TypeScript JSX     |         98 |         49 |         14 |        161 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\CardHistory.tsx                                              | TypeScript JSX     |         88 |         12 |          6 |        106 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\CardHistoryInteractive.tsx                                   | TypeScript JSX     |         95 |         14 |          9 |        118 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\ClanPraisesFolder.js                                         | JavaScript         |          9 |          0 |          6 |         15 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\Comment.js                                                   | JavaScript         |        194 |          7 |         16 |        217 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\CommentForm.js                                               | JavaScript         |         47 |          0 |          8 |         55 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\CommentFormGuest.js                                          | JavaScript         |         98 |         11 |         19 |        128 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\CommentList.js                                               | JavaScript         |         17 |          0 |          7 |         24 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\Definition.js                                                | JavaScript         |        208 |         22 |         18 |        248 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\DefinitionForm.js                                            | JavaScript         |         58 |          3 |          9 |         70 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\DefinitionList.js                                            | JavaScript         |         23 |          1 |          9 |         33 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\Definitions_Modal.js                                         | JavaScript         |        186 |         13 |         35 |        234 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\EmailNotificationsButton.js                                  | JavaScript         |        113 |         78 |         35 |        226 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\FeaturedLiterature.js                                        | JavaScript         |         44 |         21 |          9 |         74 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\FinishSignUp.js                                              | JavaScript         |         64 |          1 |         10 |         75 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\FiveStarRating.js                                            | JavaScript         |         23 |          0 |          5 |         28 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\FiveStarRatingInterActive.js                                 | JavaScript         |         43 |          1 |         11 |         55 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\Footer.js                                                    | JavaScript         |         34 |          0 |          6 |         40 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\FooterMobile.js                                              | JavaScript         |         28 |          0 |          3 |         31 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\FormattedParagrahOnCard.js                                   | JavaScript         |         48 |          4 |          9 |         61 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\FormattedParagrahOnPage.js                                   | JavaScript         |         48 |          4 |          9 |         61 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\FormattedParagraph.js                                        | JavaScript         |         59 |         15 |         13 |         87 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\FormattedParagraphs.js                                       | JavaScript         |         86 |         10 |         10 |        106 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\FormattedParagraphsUnclickable.js                            | JavaScript         |         43 |         42 |         14 |         99 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\FormattedParagraphsUnclickablePNotes.js                      | JavaScript         |         43 |         42 |         12 |         97 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\FormattedPoem.js                                             | JavaScript         |         60 |         15 |         13 |         88 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\FormattedPoemOnCard.js                                       | JavaScript         |         40 |         33 |         13 |         86 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\Header1.jsx                                                  | JavaScript JSX     |        322 |         15 |         65 |        402 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\HeaderSmallScrn.js                                           | JavaScript         |        362 |         50 |         70 |        482 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\HighlightableTex33.jsx                                       | JavaScript JSX     |         68 |         25 |         19 |        112 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\Homepage.jsx                                                 | JavaScript JSX     |         64 |          0 |         10 |         74 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\IconBtn.tsx                                                  | TypeScript JSX     |         22 |          0 |          3 |         25 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\MostPopularAllposts.js                                       | JavaScript         |         85 |          0 |         19 |        104 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\MostPopularHistoryPosts.js                                   | JavaScript         |         66 |          1 |         15 |         82 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\MostPopularTribePosts.js                                     | JavaScript         |         65 |          1 |         15 |         81 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\Post.js                                                      | JavaScript         |        816 |         35 |        155 |      1,006 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\Review.js                                                    | JavaScript         |        196 |          8 |         13 |        217 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\ReviewForm.js                                                | JavaScript         |         93 |          6 |         14 |        113 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\ReviewList.js                                                | JavaScript         |         17 |          0 |          6 |         23 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\Review_Modal.js                                              | JavaScript         |        146 |          9 |         21 |        176 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\SearchBar.js                                                 | JavaScript         |        270 |         33 |         69 |        372 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\SendFeedback.js                                              | JavaScript         |        158 |         15 |         29 |        202 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\SendFeedbackmini.js                                          | JavaScript         |        163 |         15 |         29 |        207 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\ShareClanPraise.tsx                                          | TypeScript JSX     |         66 |          0 |          9 |         75 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\ShareOnFacebook.js                                           | JavaScript         |         24 |          2 |         15 |         41 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\ShareOnTwitter.js                                            | JavaScript         |         19 |          2 |          6 |         27 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\ShareOnWhatsApp.js                                           | JavaScript         |         22 |          4 |          8 |         34 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\Sharebutton.js                                               | JavaScript         |         70 |          1 |         13 |         84 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\SignInComp.js                                                | JavaScript         |        111 |         13 |         25 |        149 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\SignUpComp.js                                                | JavaScript         |        305 |         23 |         69 |        397 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\SocialAuthButtons.jsx                                        | JavaScript JSX     |         45 |         15 |         15 |         75 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\SwiperSlide.js                                               | JavaScript         |         30 |          1 |          6 |         37 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\components\Validations.js                                               | JavaScript         |        165 |         28 |         57 |        250 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\contexts\PostContext.js                                                 | JavaScript         |        318 |         10 |         45 |        373 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\contexts\SignUpFormContext.js                                           | JavaScript         |         10 |          2 |          3 |         15 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\hooks\useAsync.js                                                       | JavaScript         |         35 |          0 |         10 |         45 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\hooks\useUser.js                                                        | JavaScript         |         30 |          6 |          8 |         44 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\hooks\verifyUser.js                                                     | JavaScript         |          4 |          0 |          2 |          6 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\lib\gtag.ts                                                             | TypeScript         |          6 |          1 |          2 |          9 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\lib\posts.js                                                            | JavaScript         |          6 |          0 |          4 |         10 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\services\Comments.js                                                    | JavaScript         |         45 |          0 |          8 |         53 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\services\Definitions.js                                                 | JavaScript         |         40 |          0 |          7 |         47 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\services\Reviews.js                                                     | JavaScript         |         40 |          0 |         10 |         50 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\services\makeRequest.js                                                 | JavaScript         |         29 |          6 |          7 |         42 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\src\services\posts.ts                                                       | TypeScript         |         38 |          3 |         11 |         52 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\sw.js                                                                       | JavaScript         |          1 |          0 |          0 |          1 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\tailwind.config.js                                                          | JavaScript         |         56 |          1 |          4 |         61 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\tests\example.spec.ts                                                       | TypeScript         |         10 |          3 |          6 |         19 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\tests\url-health.spec.ts                                                    | TypeScript         |         11 |          1 |          3 |         15 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\tests\urls-space-char.spec.ts                                               | TypeScript         |         10 |          2 |          6 |         18 |
+| c:\Users\nmdla\Visual Studio Code Work\Projects\bantuclans\tsconfig.json                                                               | JSON with Comments |         42 |         82 |          1 |        125 |
+| Total                                                                                                                                  |                    |     33,585 |      1,947 |      2,748 |     38,280 |
++----------------------------------------------------------------------------------------------------------------------------------------+--------------------+------------+------------+------------+------------+

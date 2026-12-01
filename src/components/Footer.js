@@ -1,6 +1,6 @@
 import Link from "next/link";
 import SendFeedback from "./SendFeedbackmini";
-import { FaFacebook } from "react-icons/fa";
+import { FaFacebook, FaTiktok } from "react-icons/fa";
 
 export default function Footer() {
     return (
@@ -26,14 +26,22 @@ export default function Footer() {
                     </div>
                 </div>
 
-                <div>
-                    <Link href={"https://www.facebook.com/people/Clan-praises/61587423537078/"}>
-                    <div className="bg-white/30 rounded border border-gray-300 p-0.5">
-                    <FaFacebook className="text-gray-500/80" size={20}/>
-                    </div>
-                    </Link>
-                </div> 
-                
+                <div className="flex gap-12">
+                    <div>
+                        <Link href={"https://www.facebook.com/people/Clan-praises/61587423537078/"}>
+                            <div className="bg-white/30 rounded border border-gray-300 p-0.5">
+                            <FaFacebook className="text-gray-500/80" size={20}/>
+                            </div>
+                        </Link>
+                    </div> 
+                    <div>
+                        <Link href={"https://vm.tiktok.com/ZS958J5s9yS4F-bQuLH/"}>
+                            <div className="bg-white/30 rounded border border-gray-300 p-0.5">
+                            <FaTiktok className="text-gray-500/80" size={20}/>
+                            </div>
+                        </Link>
+                    </div> 
+                </div>
             </div>
         </footer>
     );
